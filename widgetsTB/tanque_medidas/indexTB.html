@@ -1,0 +1,56 @@
+<body>
+  <div id="tanks-container">
+    <div class="tank-widget" id="tank-widget-0">
+      <div class="widget-header">
+        <div class="header-text">
+          <h3 id="tank_title">Nivel del Tanque</h3>
+        </div>
+      </div>
+
+      <div class="tank-visualization">
+        <div class="tank-silhouette">
+          <div class="tank-scale">
+            <div class="scale-max">
+              <span class="scale-label">MAX</span>
+              <span class="scale-value" id="tank_max">-</span>
+            </div>
+            <div class="scale-min">
+              <span class="scale-label">MIN</span>
+              <span class="scale-value" id="tank_min">-</span>
+            </div>
+          </div>
+          <div class="water-wave" id="water_level"></div>
+          <div class="water-overlay"></div>
+          <div class="digital-readout">
+            <div class="level" id="tank_level">-</div>
+            <div class="status" id="tank_status">-</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tank-metrics">
+        <div class="metric-card">
+          <div class="name_metric">
+            <span class="material-symbols-outlined icon">water</span>
+            <div class="metric-label">Nivel</div>
+          </div>
+          <div class="metric-value">
+            <span id="tank_level_raw">-</span>
+            <span class="metric-unit" id="tank_level_unit">-</span>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="name_metric">
+            <span class="material-symbols-outlined icon">water_drop</span>
+            <div class="metric-label">Volumen</div>
+          </div>
+          <div class="metric-value">
+            <span id="tank_volume">-</span>
+            <span class="metric-unit" id="tank_volume_unit">-</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>

@@ -1,0 +1,205 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-family: 'League Spartan', sans-serif;
+}
+
+body {
+    background-color: #101322;
+    font-family: 'League Spartan', sans-serif;
+    height: 100%;
+    width: 100%;
+    padding: 0px 20px;
+}
+
+#tanks-container {
+    display: flex;   
+    max-width: 100%;
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+}
+
+.widget-header { 
+  display: flex; 
+  justify-content: center;
+  align-items: center; 
+  height: 5%;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+} 
+
+.widget-header h3 { 
+  color: #eff9ff; 
+  font-size: 1.25rem; 
+  font-weight: bold; 
+}
+
+.tank-widget {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.tank-visualization {
+    margin: 0 auto;
+    position: relative;
+    width: 100%;
+    height: 70%;
+    max-width: 400px;
+}
+
+.tank-silhouette {
+    width: 100%;
+    height: 100%;
+    border-radius: 1.5rem;
+    border: 5px solid #cbd5e1;
+    background-color: #101922;
+    display: flex;
+    flex-direction: column-reverse;
+    box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.water-wave {
+  background: linear-gradient(180deg, #1346ec 0%, #0a1c94 100%);
+  position: relative;
+  overflow: hidden;
+  height: 0%;
+  transition: height 0.8s ease;
+}
+
+.water-wave::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -50%;
+  width: 200%;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 40%;
+  transform: rotate(2deg);
+}
+
+.digital-readout {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  text-align: center;
+  pointer-events: none;
+}
+
+.digital-readout .level {
+  color: #eff9ff;
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.digital-readout .status {
+  color: rgba(239, 249, 255, 0.7);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.tank-metrics{
+  font-size: 100%;
+  height: 15%;
+  display: flex;
+  margin: 0 auto;
+  margin-top: 10px;
+  max-width: 400px;
+  justify-content: center;
+  gap: 10px;
+}
+
+.metric-card{
+  border: 1px solid rgba(239, 249, 255, 0.15);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  width: 45%;
+  padding: 10px;
+}
+
+.metric-label{
+  color: rgba(239, 249, 255, 0.7);
+  font-size: 90%;
+}
+
+.metric-value{
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.metric-value span{
+  color: #eff9ff;
+  font-weight: 700;
+}
+
+.metric-unit{
+  color: rgba(239, 249, 255, 0.65);
+  font-weight: 600;
+}
+
+.tank-scale{
+  position: absolute;
+  inset: 12px 12px 12px 12px;
+  z-index: 12;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.scale-max,
+.scale-min{
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.28);
+  border: 1px solid rgba(239, 249, 255, 0.18);
+  backdrop-filter: blur(2px);
+}
+
+.scale-min{
+  align-self: flex-start;
+}
+
+.scale-label{
+  color: rgba(239, 249, 255, 0.7);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.scale-value{
+  color: #eff9ff;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.name_metric {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+
+.name_metric .icon {
+  font-size: 90%;
+  color: #4ea1ff;
+}

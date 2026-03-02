@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-family:'League Spartan', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    background: #101322;
+}
+
+.digital_status {
+    height: 100%;
+    width: 100%;
+}
+
+.digital_status .state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgba(239, 249, 255, 0.7);
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 10px;
+    height: 100%;
+    width: 100%;
+}

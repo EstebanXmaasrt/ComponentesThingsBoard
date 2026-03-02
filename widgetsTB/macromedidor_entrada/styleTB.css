@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.material-symbols-outlined {
+  font-size: 22px;
+  color: #DE8C21;
+}
+
+.mm-root {
+  width: 100%;
+  height: 100%;
+  background: #101322;
+  font-family: 'League Spartan', sans-serif;
+  color: #fff;
+}
+
+.mm-card {
+  background: #1a1e2e;
+  border: 1px solid #323b67;
+  border-radius: 14px;
+  overflow: hidden;
+  height: 100%;
+}
+
+.mm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: rgba(222, 140, 33, 0.15);
+  border-bottom: 1px solid #323b67;
+}
+
+.mm-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mm-title {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.mm-body {
+  padding: 18px 20px;
+}
+
+#groupsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mm-caudal-block {
+  background: rgba(16,19,34,.5);
+  border: 1px solid #323b67;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.mm-caudal-header {
+  font-weight: 900;
+  margin-bottom: 5px;
+  font-size: 14px;
+  letter-spacing: .1em;
+  color: #DE8C21;
+}
+
+.mm-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 800;
+  color: #929bc9;
+  margin-bottom: 6px;
+}
+
+.mm-progress-track {
+  width: 100%;
+  height: 12px;
+  background: #232948;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.mm-progress-bar {
+  height: 100%;
+  background: #2B1204;
+  background: linear-gradient(90deg,
+    rgba(43, 18, 4, 1) 0%, 
+    rgba(130, 61, 12, 1) 50%, 
+    rgba(222, 140, 33, 1) 100%);
+  transition: width .3s ease;
+}
+
+.mm-flow {
+  font-size: 18px;
+  font-weight: 900;
+  margin-top: 8px;
+  color: #ffffff;
+}
+
+.mm-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.mm-mini-card {
+  background: rgba(16,19,34,.6);
+  border: 1px solid #323b67;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.mm-mini-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.mm-mini-label {
+  font-size: 10px;
+  font-weight: 800;
+  color: #929bc9;
+  letter-spacing: .12em;
+}
+
+.mm-mini-value {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.mm-unit {
+  font-size: 11px;
+  margin-left: 4px;
+  color: #929bc9;
+}

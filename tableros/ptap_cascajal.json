@@ -1,0 +1,2446 @@
+{
+  "title": "PTAP_CASCAJAL",
+  "image": null,
+  "mobileHide": false,
+  "mobileOrder": null,
+  "configuration": {
+    "description": "",
+    "widgets": {
+      "170b0757-8c29-bf4e-6434-68118f23978c": {
+        "typeFullFqn": "tenant.macromedidor_dinamico",
+        "type": "latest",
+        "sizeX": 7.5,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "caudal_entrada",
+                  "type": "attribute",
+                  "label": "caudal_entrada",
+                  "color": "#2196f3",
+                  "settings": {
+                    "caudalMin": 1,
+                    "caudalMax": 20
+                  },
+                  "_hash": 0.3234678003632284
+                },
+                {
+                  "name": "totalizador_1_entrada",
+                  "type": "attribute",
+                  "label": "totalizador_1_entrada",
+                  "color": "#4caf50",
+                  "settings": {
+                    "caudalMin": 1,
+                    "caudalMax": 20
+                  },
+                  "_hash": 0.14373405123103045
+                },
+                {
+                  "name": "totalizador_2_entrada",
+                  "type": "attribute",
+                  "label": "totalizador_2_entrada",
+                  "color": "#f44336",
+                  "settings": {
+                    "caudalMin": 1,
+                    "caudalMax": 20
+                  },
+                  "_hash": 0.823837399741259
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1770928255465,
+                "endTimeMs": 1771014655465
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "caudalMin": 8.5,
+            "caudalMax": 12.5
+          },
+          "title": "Attributes card",
+          "decimals": null,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "enableDataExport": false,
+          "borderRadius": "15px",
+          "widgetStyle": {},
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "170b0757-8c29-bf4e-6434-68118f23978c"
+      },
+      "5e8b8421-8e33-1be8-befe-0b92cc29bacc": {
+        "typeFullFqn": "tenant.medidor_dinamico_salida",
+        "type": "latest",
+        "sizeX": 7.5,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "caudal_salida_1",
+                  "type": "attribute",
+                  "label": "caudal_salida_1",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.4264327933255897
+                },
+                {
+                  "name": "totalizador_1_salida_1",
+                  "type": "attribute",
+                  "label": "totalizador_1_salida_1",
+                  "color": "#4caf50",
+                  "settings": {},
+                  "_hash": 0.6554137947613128
+                },
+                {
+                  "name": "totalizador_2_salida_1",
+                  "type": "attribute",
+                  "label": "totalizador_2_salida_1",
+                  "color": "#607d8b",
+                  "settings": {},
+                  "_hash": 0.913241130838003
+                },
+                {
+                  "name": "caudal_salida_2",
+                  "type": "attribute",
+                  "label": "caudal_salida_2",
+                  "color": "#ffc107",
+                  "settings": {},
+                  "_hash": 0.34960283020813765
+                },
+                {
+                  "name": "totalizador_1_salida_2",
+                  "type": "attribute",
+                  "label": "totalizador_1_salida_2",
+                  "color": "#f44336",
+                  "settings": {},
+                  "_hash": 0.029498422789996037
+                },
+                {
+                  "name": "totalizador_2_salida_2",
+                  "type": "attribute",
+                  "label": "totalizador_2_salida_2",
+                  "color": "#9c27b0",
+                  "settings": {},
+                  "_hash": 0.5855579438422077
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771337478022,
+                "endTimeMs": 1771423878022
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "caudalMin": 2,
+            "caudalMax": 8.5
+          },
+          "title": "Attributes card",
+          "decimals": null,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "enableDataExport": false,
+          "borderRadius": "15px",
+          "widgetStyle": {},
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "5e8b8421-8e33-1be8-befe-0b92cc29bacc"
+      },
+      "6cc97401-a303-22b9-a67a-9f3fed9870ee": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "dataKeys": [],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347311719,
+                "endTimeMs": 1771433711719
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<body>\n    <div class=\"title\">\n        <h5>Entradas</h5>\n    </div>\n</body>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "*{\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n}\n\nbody{\n    background: #DE8C21;\n    background: linear-gradient(90deg,rgba(222, 140, 33, 1) 0%, rgba(130, 61, 12, 1) 50%, rgba(43, 18, 4, 1) 100%);\n    display: flex;\n    align-items: center;\n}\n\n.title{\n    display: flex;\n    gap: 10px;\n}\n\n.title .icon{\n    font-size: 30px;\n    color: #FAF7FA;\n}\n\n.title h5{\n    padding-left: 10px;\n    color: #FAF7FA;\n    font-family: 'League Spartan', sans-serif;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "6cc97401-a303-22b9-a67a-9f3fed9870ee"
+      },
+      "57dc70ec-b80d-88ba-8728-980852221d40": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "presion_entrada",
+                  "type": "attribute",
+                  "label": "presion_entrada",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.3496341837064407
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347450107,
+                "endTimeMs": 1771433850107
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n\n<div class=\"card-container\">\n        <span class=\"material-symbols-outlined icon\">expand</span>\n        <h4 class=\"card-title\">Presion de Entrada</h4>\n        <p class=\"card-value\">${presion_entrada} <span class=\"card-unit\">psi</span></p>\n        <div class=\"container-units\">\n            <p class=\"card-range\">Mín: 1</p>\n            <p class=\"card-range\">Máx: 3</p>\n        </div>\n</div>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "* {\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n    font-size: 16px;\n}\n\nbody {\n  font-family: \"League Spartan\", sans-serif;\n  height: 100vh;\n  overflow: hidden;\n}\n\n.card-container {\n  background-color: #1a1e2e;\n  border: 4px solid #DE8C21;\n  border-radius: 0.75rem; \n  padding: 2rem; \n  display: flex;\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  height: 100%;\n}\n\n.card-container .icon {\n    font-size: 3rem; \n    color: #DE8C21; \n    font-variation-settings: 'FILL' 1;\n    padding: 10px;\n}\n\n.card-title {\n  color: #929bc9;\n  font-weight: 700; \n}\n\n.card-value {\n  color: white;\n  font-size: 1.3rem; \n  font-weight: 900; \n  letter-spacing: -0.025em; \n  padding: 10px;\n}\n\n.card-container .container-units{\n    display: flex;\n    flex-direction: column;\n}\n\n.card-unit {\n  font-size: 1.125rem; \n  font-weight: 500; \n  color: #DE8C21;\n}\n\n.card-range {\n  font-size: 0.8rem; \n  color: #929bc9;\n  font-weight: 500;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "15px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "57dc70ec-b80d-88ba-8728-980852221d40"
+      },
+      "a92f6f8a-34bb-58bf-dcb1-7aa7768d0b36": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "dataKeys": [],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347559011,
+                "endTimeMs": 1771433959011
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<body>\n    <link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n    <div class=\"title\">\n        <!--<span class=\"material-symbols-outlined icon\">login</span>-->\n        <h5>Salidas</h5>\n    </div>\n</body>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "*{\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n}\n\nbody{\n    background: #21c2de;\n    background: linear-gradient(90deg,rgba(33, 194, 222, 1) 0%, rgba(12, 61, 130, 1) 50%, rgba(4, 7, 43, 1) 100%);\n    display: flex;\n    align-items: center;\n}\n\n.title{\n    display: flex;\n    gap: 10px;\n}\n\n.title .icon{\n    font-size: 30px;\n    color: #FAF7FA;\n}\n\n.title h5{\n    padding-left: 10px;\n    color: #FAF7FA;\n    font-family: 'League Spartan', sans-serif;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "a92f6f8a-34bb-58bf-dcb1-7aa7768d0b36"
+      },
+      "072f444f-c3ba-0dd1-b43b-643044e0097a": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "presion_salida_1",
+                  "type": "attribute",
+                  "label": "presion_salida_1",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.7860091043859924
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347450107,
+                "endTimeMs": 1771433850107
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n\n<div class=\"card-container\">\n        <span class=\"material-symbols-outlined icon\">expand</span>\n        <h4 class=\"card-title\">Presion de Salida 1</h4>\n        <p class=\"card-value\">${presion_salida_1} <span class=\"card-unit\">psi</span></p>\n        <p class=\"card-range\">Mín: 1</p>\n        <p class=\"card-range\">Máx: 3</p>\n</div>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "* {\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n    font-size: 16px;\n}\n\nbody {\n  font-family: \"League Spartan\", sans-serif;\n  height: 100vh;\n  overflow: hidden;\n}\n\n.card-container {\n  background-color: #1a1e2e;\n  border: 4px solid #21c2de;\n  border-radius: 0.75rem; \n  padding: 2rem; \n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  height: 100%;\n}\n\n.card-container .icon {\n    font-size: 3rem; \n    color: #21c2de; \n    font-variation-settings: 'FILL' 1;\n    padding: 10px;\n}\n\n.card-title {\n  color: #929bc9;\n  font-weight: 700; \n}\n\n.card-value {\n  color: white;\n  font-size: 1.3rem; \n  font-weight: 900; \n  letter-spacing: -0.025em; \n  padding: 10px;\n}\n\n.card-unit {\n  font-size: 1.125rem; \n  font-weight: 500; \n  color: #21c2de;\n}\n\n.card-range {\n  font-size: 0.8rem; \n  color: #929bc9;\n  font-weight: 500;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "15px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "072f444f-c3ba-0dd1-b43b-643044e0097a"
+      },
+      "b38c45f5-683d-2884-a559-31a6a7a214e7": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "presion_salida_2",
+                  "type": "attribute",
+                  "label": "presion_salida_2",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.9570488802761811
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347450107,
+                "endTimeMs": 1771433850107
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n\n<div class=\"card-container\">\n        <span class=\"material-symbols-outlined icon\">expand</span>\n        <h4 class=\"card-title\">Presion de Salida 2</h4>\n        <p class=\"card-value\">${presion_salida_2} <span class=\"card-unit\">psi</span></p>\n        <p class=\"card-range\">Mín: 1</p>\n        <p class=\"card-range\">Máx: 3</p>\n</div>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "* {\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n    font-size: 16px;\n}\n\nbody {\n  font-family: \"League Spartan\", sans-serif;\n  height: 100vh;\n  overflow: hidden;\n}\n\n.card-container {\n  background-color: #1a1e2e;\n  border: 4px solid #21c2de;\n  border-radius: 0.75rem; \n  padding: 2rem; \n  display: flex;\n  flex-direction: column;\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  height: 100%;\n}\n\n.card-container .icon {\n    font-size: 3rem; \n    color: #21c2de; \n    font-variation-settings: 'FILL' 1;\n    padding: 10px;\n}\n\n.card-title {\n  color: #929bc9;\n  font-weight: 700; \n}\n\n.card-value {\n  color: white;\n  font-size: 1.3rem; \n  font-weight: 900; \n  letter-spacing: -0.025em; \n  padding: 10px;\n}\n\n.card-unit {\n  font-size: 1.125rem; \n  font-weight: 500; \n  color: #21c2de;\n}\n\n.card-range {\n  font-size: 0.8rem; \n  color: #929bc9;\n  font-weight: 500;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "15px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "b38c45f5-683d-2884-a559-31a6a7a214e7"
+      },
+      "562dd3f6-ebd7-1494-0f82-d47722f048a9": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "dataKeys": [],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347559011,
+                "endTimeMs": 1771433959011
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<body>\n    <link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n    <div class=\"title\">\n        <h5>Tanque</h5>\n    </div>\n</body>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "*{\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n}\n\nbody{\n    background: #54a1bf;\n    background: linear-gradient(90deg,rgba(84, 161, 191, 1) 0%, rgba(87, 115, 199, 1) 50%, rgba(35, 30, 115, 1) 100%);\n    display: flex;\n    align-items: center;\n}\n\n.title{\n    display: flex;\n    gap: 10px;\n}\n\n.title .icon{\n    font-size: 30px;\n    color: #FAF7FA;\n}\n\n.title h5{\n    padding-left: 10px;\n    color: #FAF7FA;\n    font-family: 'League Spartan', sans-serif;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "562dd3f6-ebd7-1494-0f82-d47722f048a9"
+      },
+      "fed4668c-9c8d-b0af-48df-ae76b1772cf1": {
+        "typeFullFqn": "tenant.tanque",
+        "type": "latest",
+        "sizeX": 7.5,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "nivel_tanque",
+                  "type": "attribute",
+                  "label": "nivel_tanque",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.8858002852365384
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771353168152,
+                "endTimeMs": 1771439568152
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "minLevel": 0.75,
+            "maxLevel": 2.8,
+            "levelUnit": "m",
+            "levelDecimals": 2
+          },
+          "title": "Attributes card",
+          "decimals": null,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "enableDataExport": false,
+          "borderRadius": "",
+          "widgetStyle": {},
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "fed4668c-9c8d-b0af-48df-ae76b1772cf1"
+      },
+      "d76c21f2-660b-ab2e-5e7a-e2384b9722f0": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "nivel_tanque",
+                  "type": "attribute",
+                  "label": "nivel_tanque",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.7786315166929084
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347450107,
+                "endTimeMs": 1771433850107
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n\n<div class=\"card-container\">\n        <span class=\"material-symbols-outlined icon\">water</span>\n        <h4 class=\"card-title\">Nivel del Tanque</h4>\n        <p class=\"card-value\">${nivel_tanque}<span class=\"card-unit\">m³</span></p>\n        <div class=\"container-units\">\n            <p class=\"card-range\">Mín: 0.75</p>\n            <p class=\"card-range\">Máx: 2.80</p>\n        </div>\n</div>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "* {\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n    font-size: 16px;\n}\n\nbody {\n  font-family: \"League Spartan\", sans-serif;\n  height: 100vh;\n  overflow: hidden;\n}\n\n.card-container {\n  background-color: #1a1e2e;\n  border: 4px solid #cbd5e1; \n  padding: 1rem; \n  border-radius: 10px;\n  display: flex;\n  /*flex-direction: column;*/\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  height: 100%;\n}\n\n.card-container .icon {\n    font-size: 2rem; \n    color: #54a1bf; \n    font-variation-settings: 'FILL' 1;\n    padding: 10px;\n}\n\n.card-title {\n  color: #929bc9;\n  font-weight: 700; \n}\n\n.card-value {\n  color: white;\n  font-size: 1.3rem; \n  font-weight: 900; \n  letter-spacing: -0.025em; \n  padding: 10px;\n  display: flex;\n  gap: 2px;\n}\n\n.card-unit {\n  font-size: 1.125rem; \n  font-weight: 500; \n  color: #54a1bf;\n}\n\n.card-range {\n  font-size: 0.8rem; \n  color: #929bc9;\n  font-weight: 500;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "15px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "d76c21f2-660b-ab2e-5e7a-e2384b9722f0"
+      },
+      "83847dd0-9079-8632-7b10-e5b68fbf3348": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "dataKeys": [],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347311719,
+                "endTimeMs": 1771433711719
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<body>\n    <div class=\"title\">\n        <h5>Válvula Salida 1</h5>\n    </div>\n</body>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "*{\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n}\n\nbody{\n    background: #DE8C21;\n    background: linear-gradient(90deg,rgba(222, 140, 33, 1) 0%, rgba(130, 61, 12, 1) 50%, rgba(43, 18, 4, 1) 100%);\n    display: flex;\n    align-items: center;\n}\n\n.title{\n    display: flex;\n    gap: 10px;\n}\n\n.title .icon{\n    font-size: 30px;\n    color: #FAF7FA;\n}\n\n.title h5{\n    padding-left: 10px;\n    color: #FAF7FA;\n    font-family: 'League Spartan', sans-serif;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "83847dd0-9079-8632-7b10-e5b68fbf3348"
+      },
+      "20a4a922-9120-26b0-d4af-0dd4762f720c": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "entity",
+              "name": "",
+              "dataKeys": [],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347559011,
+                "endTimeMs": 1771433959011
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<body>\n    <link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n    <div class=\"title\">\n        <h5>Válvula Salida 2</h5>\n    </div>\n</body>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "*{\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n}\n\nbody{\n    background: #21c2de;\n    background: linear-gradient(90deg,rgba(33, 194, 222, 1) 0%, rgba(12, 61, 130, 1) 50%, rgba(4, 7, 43, 1) 100%);\n    display: flex;\n    align-items: center;\n}\n\n.title{\n    display: flex;\n    gap: 10px;\n}\n\n.title .icon{\n    font-size: 30px;\n    color: #FAF7FA;\n}\n\n.title h5{\n    padding-left: 10px;\n    color: #FAF7FA;\n    font-family: 'League Spartan', sans-serif;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "20a4a922-9120-26b0-d4af-0dd4762f720c"
+      },
+      "0deb3c7e-a69f-3ac2-ef1b-b33df0c04652": {
+        "typeFullFqn": "system.cards.markdown_card",
+        "type": "latest",
+        "sizeX": 5,
+        "sizeY": 3.5,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "volumen_tanque",
+                  "type": "attribute",
+                  "label": "volumen_tanque",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.24770105711335866
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771347450107,
+                "endTimeMs": 1771433850107
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "useMarkdownTextFunction": false,
+            "markdownTextPattern": "<link href=\"https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap\" rel=\"stylesheet\"/>\n\n<div class=\"card-container\">\n        <span class=\"material-symbols-outlined icon\">water_drop</span>\n        <h4 class=\"card-title\">Volumen del Tanque</h4>\n        <p class=\"card-value\">${volumen_tanque} <span class=\"card-unit\">m³</span></p>\n</div>",
+            "markdownTextFunction": "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+            "applyDefaultMarkdownStyle": true,
+            "markdownCss": "* {\n    box-sizing: border-box;\n    margin: 0;\n    padding: 0;\n    font-size: 16px;\n}\n\nbody {\n  font-family: \"League Spartan\", sans-serif;\n  height: 100vh;\n  overflow: hidden;\n}\n\n.card-container {\n  background-color: #1a1e2e;\n  border: 4px solid #cbd5e1; \n  padding: 1rem; \n  border-radius: 10px;\n  display: flex;\n  /*flex-direction: column;*/\n  justify-content: center;\n  align-items: center;\n  text-align: center;\n  height: 100%;\n}\n\n.card-container .icon {\n    font-size: 2rem; \n    color: #54a1bf; \n    font-variation-settings: 'FILL' 1;\n    padding: 10px;\n}\n\n.card-title {\n  color: #929bc9;\n  font-weight: 700; \n}\n\n.card-value {\n  color: white;\n  font-size: 1.3rem; \n  font-weight: 900; \n  letter-spacing: -0.025em; \n  padding: 10px;\n  display: flex;\n  gap: 2px;\n}\n\n.card-unit {\n  font-size: 1.125rem; \n  font-weight: 500; \n  color: #54a1bf;\n}\n\n.card-range {\n  font-size: 0.8rem; \n  color: #929bc9;\n  font-weight: 500;\n}"
+          },
+          "title": "Markdown/HTML Card",
+          "showTitleIcon": false,
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "titleTooltip": "",
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "titleStyle": {
+            "fontSize": "16px",
+            "fontWeight": 400
+          },
+          "showLegend": false,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "enableDataExport": false,
+          "borderRadius": "15px",
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "0deb3c7e-a69f-3ac2-ef1b-b33df0c04652"
+      },
+      "0f3f7438-ae14-2d69-7f61-96e11e7cd58f": {
+        "typeFullFqn": "system.water_stop",
+        "type": "rpc",
+        "sizeX": 1,
+        "sizeY": 1,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "background": {
+              "type": "color",
+              "imageUrl": null,
+              "color": "#1A1E2E",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            },
+            "padding": "12px",
+            "scadaSymbolUrl": "tb-image;/api/images/system/waterstop.svg",
+            "scadaSymbolObjectSettings": {
+              "behavior": {
+                "opened": {
+                  "action": "GET_ATTRIBUTE",
+                  "defaultValue": false,
+                  "executeRpc": {
+                    "method": "getState",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "getAttribute": {
+                    "key": "salida1_abierta",
+                    "scope": "SERVER_SCOPE"
+                  },
+                  "getTimeSeries": {
+                    "key": "state"
+                  },
+                  "getAlarmStatus": {
+                    "severityList": null,
+                    "typeList": null
+                  },
+                  "dataToValue": {
+                    "type": "NONE",
+                    "compareToValue": true,
+                    "dataToValueFunction": "/* Should return boolean value */\nreturn data;"
+                  }
+                },
+                "open": {
+                  "action": "EXECUTE_RPC",
+                  "executeRpc": {
+                    "method": "setValvulaSalida1",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "setAttribute": {
+                    "scope": "SHARED_SCOPE",
+                    "key": "open"
+                  },
+                  "putTimeSeries": {
+                    "key": "state"
+                  },
+                  "valueToData": {
+                    "type": "CONSTANT",
+                    "constantValue": "abrir",
+                    "valueToDataFunction": "/* Convert input boolean value to RPC parameters or attribute/time-series value */\nreturn value;"
+                  }
+                },
+                "close": {
+                  "action": "EXECUTE_RPC",
+                  "executeRpc": {
+                    "method": "setValvulaSalida2",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "setAttribute": {
+                    "scope": "SHARED_SCOPE",
+                    "key": "open"
+                  },
+                  "putTimeSeries": {
+                    "key": "state"
+                  },
+                  "valueToData": {
+                    "type": "CONSTANT",
+                    "constantValue": "cerrar",
+                    "valueToDataFunction": "/* Convert input boolean value to RPC parameters or attribute/time-series value */\nreturn value;"
+                  }
+                },
+                "closeAnimation": {
+                  "action": "DO_NOTHING",
+                  "defaultValue": false,
+                  "executeRpc": {
+                    "method": "getState",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "getAttribute": {
+                    "key": "state",
+                    "scope": null
+                  },
+                  "getTimeSeries": {
+                    "key": "state"
+                  },
+                  "getAlarmStatus": {
+                    "severityList": null,
+                    "typeList": null
+                  },
+                  "dataToValue": {
+                    "type": "NONE",
+                    "compareToValue": true,
+                    "dataToValueFunction": "/* Should return boolean value */\nreturn data;"
+                  }
+                }
+              },
+              "properties": {
+                "openedColor": "#DE8C21",
+                "closedColor": "#D12730",
+                "pipeColor": "#FFFFFF"
+              }
+            }
+          },
+          "title": "Water stop",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "actions": {},
+          "widgetCss": "",
+          "noDataDisplayMessage": "",
+          "titleFont": {
+            "size": 16,
+            "sizeUnit": "px",
+            "family": "Roboto",
+            "weight": "500",
+            "style": null,
+            "lineHeight": "1.6"
+          },
+          "showTitleIcon": false,
+          "titleTooltip": "",
+          "titleStyle": null,
+          "pageSize": 1024,
+          "titleIcon": "mdi:lightbulb-outline",
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "configMode": "basic",
+          "targetDevice": {
+            "type": "device",
+            "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23"
+          },
+          "titleColor": null,
+          "borderRadius": "0px",
+          "margin": "0px",
+          "datasources": []
+        },
+        "row": 0,
+        "col": 0,
+        "id": "0f3f7438-ae14-2d69-7f61-96e11e7cd58f"
+      },
+      "93b6e138-8cee-5363-d1c7-642500b554bc": {
+        "typeFullFqn": "system.water_stop",
+        "type": "rpc",
+        "sizeX": 1,
+        "sizeY": 1,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "background": {
+              "type": "color",
+              "imageUrl": null,
+              "color": "#1A1E2E",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            },
+            "padding": "12px",
+            "scadaSymbolUrl": "tb-image;/api/images/system/waterstop.svg",
+            "scadaSymbolObjectSettings": {
+              "behavior": {
+                "opened": {
+                  "action": "GET_ATTRIBUTE",
+                  "defaultValue": false,
+                  "executeRpc": {
+                    "method": "getState",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "getAttribute": {
+                    "scope": "SERVER_SCOPE",
+                    "key": "salida2_abierta"
+                  },
+                  "getTimeSeries": {
+                    "key": "state"
+                  },
+                  "getAlarmStatus": {
+                    "severityList": null,
+                    "typeList": null
+                  },
+                  "dataToValue": {
+                    "type": "NONE",
+                    "dataToValueFunction": "/* Should return boolean value */\nreturn data;",
+                    "compareToValue": true
+                  }
+                },
+                "open": {
+                  "action": "SET_ATTRIBUTE",
+                  "executeRpc": {
+                    "method": "setState",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "setAttribute": {
+                    "key": "open",
+                    "scope": "SHARED_SCOPE"
+                  },
+                  "putTimeSeries": {
+                    "key": "state"
+                  },
+                  "valueToData": {
+                    "type": "CONSTANT",
+                    "constantValue": true,
+                    "valueToDataFunction": "/* Convert input boolean value to RPC parameters or attribute/time-series value */\nreturn value;"
+                  }
+                },
+                "close": {
+                  "action": "SET_ATTRIBUTE",
+                  "executeRpc": {
+                    "method": "setState",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "setAttribute": {
+                    "key": "open",
+                    "scope": "SHARED_SCOPE"
+                  },
+                  "putTimeSeries": {
+                    "key": "state"
+                  },
+                  "valueToData": {
+                    "type": "CONSTANT",
+                    "constantValue": false,
+                    "valueToDataFunction": "/* Convert input boolean value to RPC parameters or attribute/time-series value */\nreturn value;"
+                  }
+                },
+                "closeAnimation": {
+                  "action": "DO_NOTHING",
+                  "defaultValue": false,
+                  "executeRpc": {
+                    "method": "getState",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "getAttribute": {
+                    "key": "state",
+                    "scope": null
+                  },
+                  "getTimeSeries": {
+                    "key": "state"
+                  },
+                  "getAlarmStatus": {
+                    "severityList": null,
+                    "typeList": null
+                  },
+                  "dataToValue": {
+                    "type": "NONE",
+                    "compareToValue": true,
+                    "dataToValueFunction": "/* Should return boolean value */\nreturn data;"
+                  }
+                }
+              },
+              "properties": {
+                "openedColor": "#21C2DE",
+                "closedColor": "#D12730",
+                "pipeColor": "#FFFFFF"
+              }
+            }
+          },
+          "title": "Water stop",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "actions": {},
+          "widgetCss": "",
+          "noDataDisplayMessage": "",
+          "titleFont": {
+            "size": 16,
+            "sizeUnit": "px",
+            "family": "Roboto",
+            "weight": "500",
+            "style": null,
+            "lineHeight": "1.6"
+          },
+          "showTitleIcon": false,
+          "titleTooltip": "",
+          "titleStyle": null,
+          "pageSize": 1024,
+          "titleIcon": "mdi:lightbulb-outline",
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "configMode": "basic",
+          "targetDevice": {
+            "type": "device",
+            "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23"
+          },
+          "titleColor": null,
+          "borderRadius": "0px",
+          "margin": "0px",
+          "datasources": []
+        },
+        "row": 0,
+        "col": 0,
+        "id": "93b6e138-8cee-5363-d1c7-642500b554bc"
+      },
+      "d8ebeae1-ae73-a155-5b2b-f240d1a49f3c": {
+        "typeFullFqn": "tenant.estado_valvula",
+        "type": "latest",
+        "sizeX": 7.5,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "salida1_abierta",
+                  "type": "attribute",
+                  "label": "salida1_abierta",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.331270384007579
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771354745111,
+                "endTimeMs": 1771441145111
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {},
+          "title": "Attributes card",
+          "decimals": null,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetStyle": {},
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "d8ebeae1-ae73-a155-5b2b-f240d1a49f3c"
+      },
+      "5034e5f3-eb78-ee92-148f-dc43c812fec4": {
+        "typeFullFqn": "tenant.estado_valvula_salida",
+        "type": "latest",
+        "sizeX": 7.5,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "salida2_abierta",
+                  "type": "attribute",
+                  "label": "salida2_abierta",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.35896459942203673
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771355025833,
+                "endTimeMs": 1771441425833
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {},
+          "title": "Attributes card",
+          "decimals": null,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetStyle": {},
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "5034e5f3-eb78-ee92-148f-dc43c812fec4"
+      },
+      "4e9bd8fe-a5d0-4b75-43ec-f25a1b5e8ccf": {
+        "typeFullFqn": "system.water_stop",
+        "type": "rpc",
+        "sizeX": 1,
+        "sizeY": 1,
+        "config": {
+          "showTitle": false,
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "background": {
+              "type": "color",
+              "imageUrl": null,
+              "color": "#1A1E2E",
+              "overlay": {
+                "enabled": false,
+                "color": "rgba(255,255,255,0.72)",
+                "blur": 3
+              }
+            },
+            "padding": "12px",
+            "scadaSymbolUrl": "tb-image;/api/images/system/waterstop.svg",
+            "scadaSymbolObjectSettings": {
+              "behavior": {
+                "opened": {
+                  "action": "GET_ATTRIBUTE",
+                  "defaultValue": false,
+                  "executeRpc": {
+                    "method": "getState",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "getAttribute": {
+                    "scope": "SERVER_SCOPE",
+                    "key": "salida2_abierta"
+                  },
+                  "getTimeSeries": {
+                    "key": "state"
+                  },
+                  "getAlarmStatus": {
+                    "severityList": null,
+                    "typeList": null
+                  },
+                  "dataToValue": {
+                    "type": "NONE",
+                    "dataToValueFunction": "/* Should return boolean value */\nreturn data;",
+                    "compareToValue": true
+                  }
+                },
+                "open": {
+                  "action": "EXECUTE_RPC",
+                  "executeRpc": {
+                    "method": "setValvulaSalida1",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "setAttribute": {
+                    "key": "open",
+                    "scope": "SHARED_SCOPE"
+                  },
+                  "putTimeSeries": {
+                    "key": "state"
+                  },
+                  "valueToData": {
+                    "type": "CONSTANT",
+                    "constantValue": "abrir",
+                    "valueToDataFunction": "/* Convert input boolean value to RPC parameters or attribute/time-series value */\nreturn value;"
+                  }
+                },
+                "close": {
+                  "action": "EXECUTE_RPC",
+                  "executeRpc": {
+                    "method": "setValvulaSalida2",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "setAttribute": {
+                    "key": "open",
+                    "scope": "SHARED_SCOPE"
+                  },
+                  "putTimeSeries": {
+                    "key": "state"
+                  },
+                  "valueToData": {
+                    "type": "CONSTANT",
+                    "constantValue": "cerrar",
+                    "valueToDataFunction": "/* Convert input boolean value to RPC parameters or attribute/time-series value */\nreturn value;"
+                  }
+                },
+                "closeAnimation": {
+                  "action": "DO_NOTHING",
+                  "defaultValue": false,
+                  "executeRpc": {
+                    "method": "getState",
+                    "requestTimeout": 5000,
+                    "requestPersistent": false,
+                    "persistentPollingInterval": 1000
+                  },
+                  "getAttribute": {
+                    "key": "state",
+                    "scope": null
+                  },
+                  "getTimeSeries": {
+                    "key": "state"
+                  },
+                  "getAlarmStatus": {
+                    "severityList": null,
+                    "typeList": null
+                  },
+                  "dataToValue": {
+                    "type": "NONE",
+                    "compareToValue": true,
+                    "dataToValueFunction": "/* Should return boolean value */\nreturn data;"
+                  }
+                }
+              },
+              "properties": {
+                "openedColor": "#21C2DE",
+                "closedColor": "#D12730",
+                "pipeColor": "#FFFFFF"
+              }
+            }
+          },
+          "title": "Water stop",
+          "dropShadow": true,
+          "enableFullscreen": false,
+          "widgetStyle": {},
+          "actions": {},
+          "widgetCss": "",
+          "noDataDisplayMessage": "",
+          "titleFont": {
+            "size": 16,
+            "sizeUnit": "px",
+            "family": "Roboto",
+            "weight": "500",
+            "style": null,
+            "lineHeight": "1.6"
+          },
+          "showTitleIcon": false,
+          "titleTooltip": "",
+          "titleStyle": null,
+          "pageSize": 1024,
+          "titleIcon": "mdi:lightbulb-outline",
+          "iconColor": "rgba(0, 0, 0, 0.87)",
+          "iconSize": "24px",
+          "configMode": "basic",
+          "targetDevice": {
+            "type": "device",
+            "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23"
+          },
+          "titleColor": null,
+          "borderRadius": "0px",
+          "margin": "0px",
+          "datasources": []
+        },
+        "row": 0,
+        "col": 0,
+        "id": "4e9bd8fe-a5d0-4b75-43ec-f25a1b5e8ccf"
+      },
+      "0f170348-496b-4aa6-4cd1-d091c5daf8fe": {
+        "typeFullFqn": "tenant.estado_valvula",
+        "type": "latest",
+        "sizeX": 7.5,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "salida1_abierta",
+                  "type": "attribute",
+                  "label": "salida1_abierta",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.16946699808297128
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771356635444,
+                "endTimeMs": 1771443035444
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {},
+          "title": "Attributes card",
+          "decimals": null,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetStyle": {},
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "0f170348-496b-4aa6-4cd1-d091c5daf8fe"
+      },
+      "d67e48b6-e202-d966-57d0-362ad73da64e": {
+        "typeFullFqn": "tenant.estado_valvula_salida",
+        "type": "latest",
+        "sizeX": 7.5,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "salida2_abierta",
+                  "type": "attribute",
+                  "label": "salida2_abierta",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.48086825733912986
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1771356696759,
+                "endTimeMs": 1771443096759
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {},
+          "title": "Attributes card",
+          "decimals": null,
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true,
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "enableDataExport": false,
+          "borderRadius": "5px",
+          "widgetStyle": {},
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": ""
+        },
+        "row": 0,
+        "col": 0,
+        "id": "d67e48b6-e202-d966-57d0-362ad73da64e"
+      },
+      "fc9e6025-0eee-9e12-fa18-ebcf6fb6b815": {
+        "typeFullFqn": "tenant.tanque_dinamico",
+        "type": "latest",
+        "sizeX": 7.5,
+        "sizeY": 3,
+        "config": {
+          "datasources": [
+            {
+              "type": "device",
+              "name": "",
+              "deviceId": "9a6aa800-0389-11f1-a039-cb3029cc6c23",
+              "dataKeys": [
+                {
+                  "name": "nivel_tanque",
+                  "type": "attribute",
+                  "label": "nivel_tanque",
+                  "color": "#2196f3",
+                  "settings": {},
+                  "_hash": 0.14846456093625493
+                },
+                {
+                  "name": "volumen_tanque",
+                  "type": "attribute",
+                  "label": "volumen_tanque",
+                  "color": "#4caf50",
+                  "settings": {},
+                  "_hash": 0.44899653943955276
+                }
+              ],
+              "alarmFilterConfig": {
+                "statusList": [
+                  "ACTIVE"
+                ]
+              }
+            }
+          ],
+          "timewindow": {
+            "displayValue": "",
+            "selectedTab": 0,
+            "realtime": {
+              "realtimeType": 1,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideQuickInterval": false
+            },
+            "history": {
+              "historyType": 0,
+              "interval": 1000,
+              "timewindowMs": 60000,
+              "fixedTimewindow": {
+                "startTimeMs": 1772034905058,
+                "endTimeMs": 1772121305058
+              },
+              "quickInterval": "CURRENT_DAY",
+              "hideInterval": false,
+              "hideLastInterval": false,
+              "hideFixedInterval": false,
+              "hideQuickInterval": false
+            },
+            "aggregation": {
+              "type": "AVG",
+              "limit": 25000
+            }
+          },
+          "showTitle": false,
+          "backgroundColor": "#fff",
+          "color": "rgba(0, 0, 0, 0.87)",
+          "padding": "0px",
+          "settings": {
+            "minLevel": 0.75,
+            "maxLevel": 2.8,
+            "title": "Tanque",
+            "levelUnit": "m",
+            "levelDecimals": 2,
+            "volumeUnit": "m³",
+            "volumeDecimals": 2
+          },
+          "title": "Attributes card",
+          "decimals": null,
+          "dropShadow": false,
+          "enableFullscreen": false,
+          "enableDataExport": false,
+          "borderRadius": "15px",
+          "widgetStyle": {},
+          "widgetCss": "",
+          "pageSize": 1024,
+          "noDataDisplayMessage": "",
+          "useDashboardTimewindow": true,
+          "displayTimewindow": true
+        },
+        "row": 0,
+        "col": 0,
+        "id": "fc9e6025-0eee-9e12-fa18-ebcf6fb6b815"
+      }
+    },
+    "states": {
+      "default": {
+        "name": "PTAP_CASCAJAL",
+        "root": true,
+        "layouts": {
+          "main": {
+            "widgets": {
+              "170b0757-8c29-bf4e-6434-68118f23978c": {
+                "sizeX": 13,
+                "sizeY": 9,
+                "row": 1,
+                "col": 0
+              },
+              "5e8b8421-8e33-1be8-befe-0b92cc29bacc": {
+                "sizeX": 10,
+                "sizeY": 14,
+                "row": 1,
+                "col": 13
+              },
+              "6cc97401-a303-22b9-a67a-9f3fed9870ee": {
+                "sizeX": 13,
+                "sizeY": 1,
+                "row": 0,
+                "col": 0
+              },
+              "57dc70ec-b80d-88ba-8728-980852221d40": {
+                "sizeX": 13,
+                "sizeY": 5,
+                "row": 10,
+                "col": 0
+              },
+              "a92f6f8a-34bb-58bf-dcb1-7aa7768d0b36": {
+                "sizeX": 14,
+                "sizeY": 1,
+                "row": 0,
+                "col": 13
+              },
+              "072f444f-c3ba-0dd1-b43b-643044e0097a": {
+                "sizeX": 4,
+                "sizeY": 7,
+                "row": 1,
+                "col": 23
+              },
+              "b38c45f5-683d-2884-a559-31a6a7a214e7": {
+                "sizeX": 4,
+                "sizeY": 7,
+                "row": 8,
+                "col": 23
+              },
+              "562dd3f6-ebd7-1494-0f82-d47722f048a9": {
+                "sizeX": 13,
+                "sizeY": 1,
+                "row": 15,
+                "col": 0
+              },
+              "fed4668c-9c8d-b0af-48df-ae76b1772cf1": {
+                "sizeX": 6,
+                "sizeY": 7,
+                "row": 16,
+                "col": 0
+              },
+              "d76c21f2-660b-ab2e-5e7a-e2384b9722f0": {
+                "sizeX": 7,
+                "sizeY": 4,
+                "row": 16,
+                "col": 6
+              },
+              "83847dd0-9079-8632-7b10-e5b68fbf3348": {
+                "sizeX": 7,
+                "sizeY": 1,
+                "row": 15,
+                "col": 13
+              },
+              "20a4a922-9120-26b0-d4af-0dd4762f720c": {
+                "sizeX": 7,
+                "sizeY": 1,
+                "row": 15,
+                "col": 20
+              },
+              "0deb3c7e-a69f-3ac2-ef1b-b33df0c04652": {
+                "sizeX": 7,
+                "sizeY": 3,
+                "row": 20,
+                "col": 6
+              },
+              "0f3f7438-ae14-2d69-7f61-96e11e7cd58f": {
+                "sizeX": 7,
+                "sizeY": 6,
+                "row": 16,
+                "col": 13
+              },
+              "93b6e138-8cee-5363-d1c7-642500b554bc": {
+                "sizeX": 7,
+                "sizeY": 6,
+                "row": 16,
+                "col": 20
+              },
+              "d8ebeae1-ae73-a155-5b2b-f240d1a49f3c": {
+                "sizeX": 7,
+                "sizeY": 1,
+                "row": 22,
+                "col": 13
+              },
+              "5034e5f3-eb78-ee92-148f-dc43c812fec4": {
+                "sizeX": 7,
+                "sizeY": 1,
+                "row": 22,
+                "col": 20
+              }
+            },
+            "gridSettings": {
+              "layoutType": "default",
+              "backgroundColor": "#101322",
+              "columns": 24,
+              "margin": 10,
+              "outerMargin": true,
+              "backgroundSizeMode": "100%",
+              "minColumns": 24,
+              "viewFormat": "grid",
+              "autoFillHeight": false,
+              "rowHeight": 70,
+              "backgroundImageUrl": null,
+              "mobileAutoFillHeight": false,
+              "mobileRowHeight": 70
+            },
+            "breakpoints": {
+              "xs": {
+                "gridSettings": {
+                  "layoutType": "default",
+                  "backgroundColor": "#101322",
+                  "columns": 24,
+                  "margin": 10,
+                  "outerMargin": true,
+                  "backgroundSizeMode": "100%",
+                  "minColumns": 24,
+                  "viewFormat": "grid",
+                  "autoFillHeight": false,
+                  "rowHeight": 70,
+                  "backgroundImageUrl": null,
+                  "mobileAutoFillHeight": false,
+                  "mobileRowHeight": 70
+                },
+                "widgets": {
+                  "170b0757-8c29-bf4e-6434-68118f23978c": {
+                    "sizeX": 24,
+                    "sizeY": 23,
+                    "row": 3,
+                    "col": 0
+                  },
+                  "5e8b8421-8e33-1be8-befe-0b92cc29bacc": {
+                    "sizeX": 24,
+                    "sizeY": 36,
+                    "row": 37,
+                    "col": 0
+                  },
+                  "6cc97401-a303-22b9-a67a-9f3fed9870ee": {
+                    "sizeX": 24,
+                    "sizeY": 3,
+                    "row": 0,
+                    "col": 0
+                  },
+                  "57dc70ec-b80d-88ba-8728-980852221d40": {
+                    "sizeX": 24,
+                    "sizeY": 8,
+                    "row": 26,
+                    "col": 0
+                  },
+                  "a92f6f8a-34bb-58bf-dcb1-7aa7768d0b36": {
+                    "sizeX": 24,
+                    "sizeY": 3,
+                    "row": 34,
+                    "col": 0
+                  },
+                  "072f444f-c3ba-0dd1-b43b-643044e0097a": {
+                    "sizeX": 12,
+                    "sizeY": 18,
+                    "row": 73,
+                    "col": 0
+                  },
+                  "b38c45f5-683d-2884-a559-31a6a7a214e7": {
+                    "sizeX": 12,
+                    "sizeY": 18,
+                    "row": 73,
+                    "col": 12
+                  },
+                  "562dd3f6-ebd7-1494-0f82-d47722f048a9": {
+                    "sizeX": 24,
+                    "sizeY": 3,
+                    "row": 91,
+                    "col": 0
+                  },
+                  "83847dd0-9079-8632-7b10-e5b68fbf3348": {
+                    "sizeX": 24,
+                    "sizeY": 3,
+                    "row": 120,
+                    "col": 0
+                  },
+                  "20a4a922-9120-26b0-d4af-0dd4762f720c": {
+                    "sizeX": 24,
+                    "sizeY": 3,
+                    "row": 135,
+                    "col": 0
+                  },
+                  "0f3f7438-ae14-2d69-7f61-96e11e7cd58f": {
+                    "sizeX": 24,
+                    "sizeY": 9,
+                    "row": 123,
+                    "col": 0
+                  },
+                  "4e9bd8fe-a5d0-4b75-43ec-f25a1b5e8ccf": {
+                    "sizeX": 24,
+                    "sizeY": 9,
+                    "row": 138,
+                    "col": 0
+                  },
+                  "0f170348-496b-4aa6-4cd1-d091c5daf8fe": {
+                    "sizeX": 24,
+                    "sizeY": 3,
+                    "row": 132,
+                    "col": 0
+                  },
+                  "d67e48b6-e202-d966-57d0-362ad73da64e": {
+                    "sizeX": 24,
+                    "sizeY": 3,
+                    "row": 147,
+                    "col": 0
+                  },
+                  "fc9e6025-0eee-9e12-fa18-ebcf6fb6b815": {
+                    "sizeX": 24,
+                    "sizeY": 26,
+                    "row": 94,
+                    "col": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "entityAliases": {},
+    "filters": {},
+    "timewindow": {
+      "displayValue": "",
+      "hideAggregation": false,
+      "hideAggInterval": false,
+      "hideTimezone": false,
+      "selectedTab": 0,
+      "realtime": {
+        "realtimeType": 0,
+        "interval": 1000,
+        "timewindowMs": 60000,
+        "quickInterval": "CURRENT_DAY",
+        "hideInterval": false,
+        "hideLastInterval": false,
+        "hideQuickInterval": false
+      },
+      "history": {
+        "historyType": 0,
+        "interval": 1000,
+        "timewindowMs": 60000,
+        "fixedTimewindow": {
+          "startTimeMs": 1770928248827,
+          "endTimeMs": 1771014648827
+        },
+        "quickInterval": "CURRENT_DAY",
+        "hideInterval": false,
+        "hideLastInterval": false,
+        "hideFixedInterval": false,
+        "hideQuickInterval": false
+      },
+      "aggregation": {
+        "type": "AVG",
+        "limit": 25000
+      }
+    },
+    "settings": {
+      "stateControllerId": "entity",
+      "showTitle": false,
+      "showDashboardsSelect": true,
+      "showEntitiesSelect": true,
+      "showDashboardTimewindow": true,
+      "showDashboardExport": true,
+      "toolbarAlwaysOpen": true,
+      "titleColor": "rgba(0,0,0,0.870588)",
+      "showDashboardLogo": false,
+      "dashboardLogoUrl": null,
+      "hideToolbar": true,
+      "showFilters": true,
+      "showUpdateDashboardImage": true,
+      "dashboardCss": ""
+    }
+  },
+  "name": "PTAP_CASCAJAL",
+  "resources": [
+    {
+      "link": "/api/images/system/waterstop.svg",
+      "title": "Water stop",
+      "type": "IMAGE",
+      "subType": "SCADA_SYMBOL",
+      "fileName": "waterstop.svg",
+      "publicResourceKey": "wLDkbtCMhfyrHyKi5KOQBHj3LVQNV2PE",
+      "mediaType": "image/svg+xml",
+      "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnRiPSJodHRwczovL3RoaW5nc2JvYXJkLmlvL3N2ZyIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiIGZpbGw9Im5vbmUiIHZlcnNpb249IjEuMSIgdmlld0JveD0iMCAwIDIwMCAyMDAiPjx0YjptZXRhZGF0YSB4bWxucz0iIj48IVtDREFUQVt7CiAgInRpdGxlIjogIldhdGVyIHN0b3AiLAogICJkZXNjcmlwdGlvbiI6ICJSZW1vdGVseSBjb250cm9sbGVkIHdhdGVyIHNodXRvZmYgdmFsdmUgd2l0aCBjb25maWd1cmFibGUgY29ubmVjdG9ycyBhbmQgdmFyaW91cyBzdGF0ZXMuIiwKICAic2VhcmNoVGFncyI6IFsKICAgICJ3YXRlciBzdG9wIgogIF0sCiAgIndpZGdldFNpemVYIjogMSwKICAid2lkZ2V0U2l6ZVkiOiAxLAogICJzdGF0ZVJlbmRlckZ1bmN0aW9uIjogIiIsCiAgInRhZ3MiOiBbCiAgICB7CiAgICAgICJ0YWciOiAiY2xpY2tBcmVhIiwKICAgICAgInN0YXRlUmVuZGVyRnVuY3Rpb24iOiBudWxsLAogICAgICAiYWN0aW9ucyI6IHsKICAgICAgICAiY2xpY2siOiB7CiAgICAgICAgICAiYWN0aW9uRnVuY3Rpb24iOiAidmFyIG9wZW5lZCA9IGN0eC52YWx1ZXMub3BlbmVkO1xudmFyIGFjdGlvbiA9IG9wZW5lZCA/ICdjbG9zZScgOiAnb3Blbic7XG5cbmN0eC5hcGkuY2FsbEFjdGlvbihldmVudCwgYWN0aW9uLCB1bmRlZmluZWQsIHtcbiAgbmV4dDogKCkgPT4ge1xuICAgICBjdHguYXBpLnNldFZhbHVlKCdvcGVuZWQnLCAhb3BlbmVkKTtcbiAgfVxufSk7IgogICAgICAgIH0KICAgICAgfQogICAgfSwKICAgIHsKICAgICAgInRhZyI6ICJwaXBlLWNvbG9yIiwKICAgICAgInN0YXRlUmVuZGVyRnVuY3Rpb24iOiAidmFyIGNvbG9yID0gY3R4LnByb3BlcnRpZXMucGlwZUNvbG9yO1xuZWxlbWVudC5hdHRyKHtmaWxsOiBjb2xvcn0pOyIsCiAgICAgICJhY3Rpb25zIjogbnVsbAogICAgfSwKICAgIHsKICAgICAgInRhZyI6ICJ3YWx2ZSIsCiAgICAgICJzdGF0ZVJlbmRlckZ1bmN0aW9uIjogInZhciBvcGVuZWQgPSBjdHgudmFsdWVzLm9wZW5lZDtcbmlmIChvcGVuZWQpIHtcbiAgICBlbGVtZW50LmF0dHIoe2ZpbGw6IGN0eC5wcm9wZXJ0aWVzLm9wZW5lZENvbG9yfSk7XG4gICAgY3R4LmFwaS5yZXNldENzc0FuaW1hdGlvbihlbGVtZW50KTtcbn0gZWxzZSB7XG4gICAgZWxlbWVudC5hdHRyKHtmaWxsOiBjdHgucHJvcGVydGllcy5jbG9zZWRDb2xvcn0pO1xuICAgIGlmIChjdHgudmFsdWVzLmNsb3NlQW5pbWF0aW9uKSB7XG4gICAgICAgIGN0eC5hcGkuY3NzQW5pbWF0ZShlbGVtZW50LCA1MDApLmF0dHIoe29wYWNpdHk6IDAuMTV9KS5sb29wKDAsIHRydWUpO1xuICAgIH0gZWxzZSB7XG4gICAgICAgIGN0eC5hcGkucmVzZXRDc3NBbmltYXRpb24oZWxlbWVudCk7XG4gICAgfVxufVxuIiwKICAgICAgImFjdGlvbnMiOiBudWxsCiAgICB9CiAgXSwKICAiYmVoYXZpb3IiOiBbCiAgICB7CiAgICAgICJpZCI6ICJvcGVuZWQiLAogICAgICAibmFtZSI6ICJ7aTE4bjpzY2FkYS5zeW1ib2wub3BlbmVkfSIsCiAgICAgICJoaW50IjogIntpMThuOnNjYWRhLnN5bWJvbC5vcGVuZWQtaGludH0iLAogICAgICAiZ3JvdXAiOiBudWxsLAogICAgICAidHlwZSI6ICJ2YWx1ZSIsCiAgICAgICJ2YWx1ZVR5cGUiOiAiQk9PTEVBTiIsCiAgICAgICJ0cnVlTGFiZWwiOiBudWxsLAogICAgICAiZmFsc2VMYWJlbCI6IG51bGwsCiAgICAgICJzdGF0ZUxhYmVsIjogIntpMThuOnNjYWRhLnN5bWJvbC5vcGVuZWR9IiwKICAgICAgImRlZmF1bHRHZXRWYWx1ZVNldHRpbmdzIjogewogICAgICAgICJhY3Rpb24iOiAiR0VUX0FUVFJJQlVURSIsCiAgICAgICAgImRlZmF1bHRWYWx1ZSI6IGZhbHNlLAogICAgICAgICJleGVjdXRlUnBjIjogewogICAgICAgICAgIm1ldGhvZCI6ICJnZXRTdGF0ZSIsCiAgICAgICAgICAicmVxdWVzdFRpbWVvdXQiOiA1MDAwLAogICAgICAgICAgInJlcXVlc3RQZXJzaXN0ZW50IjogZmFsc2UsCiAgICAgICAgICAicGVyc2lzdGVudFBvbGxpbmdJbnRlcnZhbCI6IDEwMDAKICAgICAgICB9LAogICAgICAgICJnZXRBdHRyaWJ1dGUiOiB7CiAgICAgICAgICAic2NvcGUiOiAiU0hBUkVEX1NDT1BFIiwKICAgICAgICAgICJrZXkiOiAib3BlbiIKICAgICAgICB9LAogICAgICAgICJnZXRUaW1lU2VyaWVzIjogewogICAgICAgICAgImtleSI6ICJzdGF0ZSIKICAgICAgICB9LAogICAgICAgICJkYXRhVG9WYWx1ZSI6IHsKICAgICAgICAgICJ0eXBlIjogIk5PTkUiLAogICAgICAgICAgImRhdGFUb1ZhbHVlRnVuY3Rpb24iOiAiLyogU2hvdWxkIHJldHVybiBib29sZWFuIHZhbHVlICovXG5yZXR1cm4gZGF0YTsiLAogICAgICAgICAgImNvbXBhcmVUb1ZhbHVlIjogdHJ1ZQogICAgICAgIH0KICAgICAgfSwKICAgICAgImRlZmF1bHRTZXRWYWx1ZVNldHRpbmdzIjogbnVsbCwKICAgICAgImRlZmF1bHRXaWRnZXRBY3Rpb25TZXR0aW5ncyI6IG51bGwKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJvcGVuIiwKICAgICAgIm5hbWUiOiAie2kxOG46c2NhZGEuc3ltYm9sLm9wZW59IiwKICAgICAgImhpbnQiOiAie2kxOG46c2NhZGEuc3ltYm9sLm9wZW4taGludH0iLAogICAgICAiZ3JvdXAiOiBudWxsLAogICAgICAidHlwZSI6ICJhY3Rpb24iLAogICAgICAidmFsdWVUeXBlIjogIkJPT0xFQU4iLAogICAgICAidHJ1ZUxhYmVsIjogbnVsbCwKICAgICAgImZhbHNlTGFiZWwiOiBudWxsLAogICAgICAic3RhdGVMYWJlbCI6IG51bGwsCiAgICAgICJkZWZhdWx0R2V0VmFsdWVTZXR0aW5ncyI6IG51bGwsCiAgICAgICJkZWZhdWx0U2V0VmFsdWVTZXR0aW5ncyI6IHsKICAgICAgICAiYWN0aW9uIjogIlNFVF9BVFRSSUJVVEUiLAogICAgICAgICJleGVjdXRlUnBjIjogewogICAgICAgICAgIm1ldGhvZCI6ICJzZXRTdGF0ZSIsCiAgICAgICAgICAicmVxdWVzdFRpbWVvdXQiOiA1MDAwLAogICAgICAgICAgInJlcXVlc3RQZXJzaXN0ZW50IjogZmFsc2UsCiAgICAgICAgICAicGVyc2lzdGVudFBvbGxpbmdJbnRlcnZhbCI6IDEwMDAKICAgICAgICB9LAogICAgICAgICJzZXRBdHRyaWJ1dGUiOiB7CiAgICAgICAgICAic2NvcGUiOiAiU0hBUkVEX1NDT1BFIiwKICAgICAgICAgICJrZXkiOiAib3BlbiIKICAgICAgICB9LAogICAgICAgICJwdXRUaW1lU2VyaWVzIjogewogICAgICAgICAgImtleSI6ICJzdGF0ZSIKICAgICAgICB9LAogICAgICAgICJ2YWx1ZVRvRGF0YSI6IHsKICAgICAgICAgICJ0eXBlIjogIkNPTlNUQU5UIiwKICAgICAgICAgICJjb25zdGFudFZhbHVlIjogdHJ1ZSwKICAgICAgICAgICJ2YWx1ZVRvRGF0YUZ1bmN0aW9uIjogIi8qIENvbnZlcnQgaW5wdXQgYm9vbGVhbiB2YWx1ZSB0byBSUEMgcGFyYW1ldGVycyBvciBhdHRyaWJ1dGUvdGltZS1zZXJpZXMgdmFsdWUgKi9cbnJldHVybiB2YWx1ZTsiCiAgICAgICAgfQogICAgICB9LAogICAgICAiZGVmYXVsdFdpZGdldEFjdGlvblNldHRpbmdzIjogbnVsbAogICAgfSwKICAgIHsKICAgICAgImlkIjogImNsb3NlIiwKICAgICAgIm5hbWUiOiAie2kxOG46c2NhZGEuc3ltYm9sLmNsb3NlfSIsCiAgICAgICJoaW50IjogIntpMThuOnNjYWRhLnN5bWJvbC5jbG9zZS1oaW50fSIsCiAgICAgICJncm91cCI6IG51bGwsCiAgICAgICJ0eXBlIjogImFjdGlvbiIsCiAgICAgICJ2YWx1ZVR5cGUiOiAiQk9PTEVBTiIsCiAgICAgICJ0cnVlTGFiZWwiOiBudWxsLAogICAgICAiZmFsc2VMYWJlbCI6IG51bGwsCiAgICAgICJzdGF0ZUxhYmVsIjogbnVsbCwKICAgICAgImRlZmF1bHRHZXRWYWx1ZVNldHRpbmdzIjogbnVsbCwKICAgICAgImRlZmF1bHRTZXRWYWx1ZVNldHRpbmdzIjogewogICAgICAgICJhY3Rpb24iOiAiU0VUX0FUVFJJQlVURSIsCiAgICAgICAgImV4ZWN1dGVScGMiOiB7CiAgICAgICAgICAibWV0aG9kIjogInNldFN0YXRlIiwKICAgICAgICAgICJyZXF1ZXN0VGltZW91dCI6IDUwMDAsCiAgICAgICAgICAicmVxdWVzdFBlcnNpc3RlbnQiOiBmYWxzZSwKICAgICAgICAgICJwZXJzaXN0ZW50UG9sbGluZ0ludGVydmFsIjogMTAwMAogICAgICAgIH0sCiAgICAgICAgInNldEF0dHJpYnV0ZSI6IHsKICAgICAgICAgICJzY29wZSI6ICJTSEFSRURfU0NPUEUiLAogICAgICAgICAgImtleSI6ICJvcGVuIgogICAgICAgIH0sCiAgICAgICAgInB1dFRpbWVTZXJpZXMiOiB7CiAgICAgICAgICAia2V5IjogInN0YXRlIgogICAgICAgIH0sCiAgICAgICAgInZhbHVlVG9EYXRhIjogewogICAgICAgICAgInR5cGUiOiAiQ09OU1RBTlQiLAogICAgICAgICAgImNvbnN0YW50VmFsdWUiOiBmYWxzZSwKICAgICAgICAgICJ2YWx1ZVRvRGF0YUZ1bmN0aW9uIjogIi8qIENvbnZlcnQgaW5wdXQgYm9vbGVhbiB2YWx1ZSB0byBSUEMgcGFyYW1ldGVycyBvciBhdHRyaWJ1dGUvdGltZS1zZXJpZXMgdmFsdWUgKi9cbnJldHVybiB2YWx1ZTsiCiAgICAgICAgfQogICAgICB9LAogICAgICAiZGVmYXVsdFdpZGdldEFjdGlvblNldHRpbmdzIjogbnVsbAogICAgfSwKICAgIHsKICAgICAgImlkIjogImNsb3NlQW5pbWF0aW9uIiwKICAgICAgIm5hbWUiOiAie2kxOG46c2NhZGEuc3ltYm9sLmNsb3NlLXN0YXRlLWFuaW1hdGlvbn0iLAogICAgICAiaGludCI6ICJ7aTE4bjpzY2FkYS5zeW1ib2wuY2xvc2Utc3RhdGUtYW5pbWF0aW9uLWhpbnR9IiwKICAgICAgImdyb3VwIjogbnVsbCwKICAgICAgInR5cGUiOiAidmFsdWUiLAogICAgICAidmFsdWVUeXBlIjogIkJPT0xFQU4iLAogICAgICAidHJ1ZUxhYmVsIjogbnVsbCwKICAgICAgImZhbHNlTGFiZWwiOiBudWxsLAogICAgICAic3RhdGVMYWJlbCI6ICJ7aTE4bjpzY2FkYS5zeW1ib2wuYW5pbWF0aW9ufSIsCiAgICAgICJkZWZhdWx0R2V0VmFsdWVTZXR0aW5ncyI6IHsKICAgICAgICAiYWN0aW9uIjogIkRPX05PVEhJTkciLAogICAgICAgICJkZWZhdWx0VmFsdWUiOiBmYWxzZSwKICAgICAgICAiZXhlY3V0ZVJwYyI6IHsKICAgICAgICAgICJtZXRob2QiOiAiZ2V0U3RhdGUiLAogICAgICAgICAgInJlcXVlc3RUaW1lb3V0IjogNTAwMCwKICAgICAgICAgICJyZXF1ZXN0UGVyc2lzdGVudCI6IGZhbHNlLAogICAgICAgICAgInBlcnNpc3RlbnRQb2xsaW5nSW50ZXJ2YWwiOiAxMDAwCiAgICAgICAgfSwKICAgICAgICAiZ2V0QXR0cmlidXRlIjogewogICAgICAgICAgImtleSI6ICJzdGF0ZSIsCiAgICAgICAgICAic2NvcGUiOiBudWxsCiAgICAgICAgfSwKICAgICAgICAiZ2V0VGltZVNlcmllcyI6IHsKICAgICAgICAgICJrZXkiOiAic3RhdGUiCiAgICAgICAgfSwKICAgICAgICAiZGF0YVRvVmFsdWUiOiB7CiAgICAgICAgICAidHlwZSI6ICJOT05FIiwKICAgICAgICAgICJjb21wYXJlVG9WYWx1ZSI6IHRydWUsCiAgICAgICAgICAiZGF0YVRvVmFsdWVGdW5jdGlvbiI6ICIvKiBTaG91bGQgcmV0dXJuIGJvb2xlYW4gdmFsdWUgKi9cbnJldHVybiBkYXRhOyIKICAgICAgICB9CiAgICAgIH0sCiAgICAgICJkZWZhdWx0U2V0VmFsdWVTZXR0aW5ncyI6IG51bGwsCiAgICAgICJkZWZhdWx0V2lkZ2V0QWN0aW9uU2V0dGluZ3MiOiBudWxsCiAgICB9CiAgXSwKICAicHJvcGVydGllcyI6IFsKICAgIHsKICAgICAgImlkIjogIm9wZW5lZENvbG9yIiwKICAgICAgIm5hbWUiOiAie2kxOG46c2NhZGEuc3ltYm9sLm9wZW5lZC1jb2xvcn0iLAogICAgICAidHlwZSI6ICJjb2xvciIsCiAgICAgICJkZWZhdWx0IjogIiMxQzk0M0UiLAogICAgICAicmVxdWlyZWQiOiBudWxsLAogICAgICAic3ViTGFiZWwiOiBudWxsLAogICAgICAiZGl2aWRlciI6IG51bGwsCiAgICAgICJmaWVsZFN1ZmZpeCI6IG51bGwsCiAgICAgICJkaXNhYmxlT25Qcm9wZXJ0eSI6IG51bGwsCiAgICAgICJyb3dDbGFzcyI6ICIiLAogICAgICAiZmllbGRDbGFzcyI6ICIiLAogICAgICAibWluIjogbnVsbCwKICAgICAgIm1heCI6IG51bGwsCiAgICAgICJzdGVwIjogbnVsbAogICAgfSwKICAgIHsKICAgICAgImlkIjogImNsb3NlZENvbG9yIiwKICAgICAgIm5hbWUiOiAie2kxOG46c2NhZGEuc3ltYm9sLmNsb3NlZC1jb2xvcn0iLAogICAgICAidHlwZSI6ICJjb2xvciIsCiAgICAgICJkZWZhdWx0IjogIiNEMTI3MzAiLAogICAgICAicmVxdWlyZWQiOiBudWxsLAogICAgICAic3ViTGFiZWwiOiBudWxsLAogICAgICAiZGl2aWRlciI6IG51bGwsCiAgICAgICJmaWVsZFN1ZmZpeCI6IG51bGwsCiAgICAgICJkaXNhYmxlT25Qcm9wZXJ0eSI6IG51bGwsCiAgICAgICJyb3dDbGFzcyI6ICIiLAogICAgICAiZmllbGRDbGFzcyI6ICIiLAogICAgICAibWluIjogbnVsbCwKICAgICAgIm1heCI6IG51bGwsCiAgICAgICJzdGVwIjogbnVsbAogICAgfSwKICAgIHsKICAgICAgImlkIjogInBpcGVDb2xvciIsCiAgICAgICJuYW1lIjogIntpMThuOnNjYWRhLnN5bWJvbC5waXBlLWNvbG9yfSIsCiAgICAgICJ0eXBlIjogImNvbG9yIiwKICAgICAgImRlZmF1bHQiOiAiI0ZGRkZGRiIsCiAgICAgICJyZXF1aXJlZCI6IG51bGwsCiAgICAgICJzdWJMYWJlbCI6IG51bGwsCiAgICAgICJkaXZpZGVyIjogbnVsbCwKICAgICAgImZpZWxkU3VmZml4IjogbnVsbCwKICAgICAgImRpc2FibGVPblByb3BlcnR5IjogbnVsbCwKICAgICAgInJvd0NsYXNzIjogIiIsCiAgICAgICJmaWVsZENsYXNzIjogIiIsCiAgICAgICJtaW4iOiBudWxsLAogICAgICAibWF4IjogbnVsbCwKICAgICAgInN0ZXAiOiBudWxsCiAgICB9CiAgXQp9XV0+PC90YjptZXRhZGF0YT4KPHBhdGggZD0iTTE0IDY0SDE4NlYxMzZIMTRWNjRaIiBmaWxsPSIjZmZmIiB0Yjp0YWc9InBpcGUtY29sb3IiLz48cGF0aCBkPSJNMTQgNjRIMTg2VjEzNkgxNFY2NFoiIGZpbGw9InVybCgjcGFpbnQwX2xpbmVhcl8yMDg5XzIxNzY4MykiLz48cGF0aCBkPSJtMTUuNSA2NS41aDE2OXY2OWgtMTY5di02OXoiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMTg3LjUiIHk9IjUxLjUiIHdpZHRoPSIxMSIgaGVpZ2h0PSI5NyIgcng9IjUuNSIgZmlsbD0iI0Q5RDlEOSIgc3Ryb2tlPSIjNzI3MTcxIiBzdHJva2Utd2lkdGg9IjMiLz48cmVjdCB4PSIxLjUiIHk9IjUxLjUiIHdpZHRoPSIxMSIgaGVpZ2h0PSI5NyIgcng9IjUuNSIgZmlsbD0iI0Q5RDlEOSIgc3Ryb2tlPSIjNzI3MTcxIiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJtNzAuNSA0NmMwIDEuOTMzIDEuNTY3IDMuNSAzLjUgMy41bDUyIDFlLTRjMS45MzMgMCAzLjUtMS41NjcgMy41LTMuNXYtMzdjMC00LjY5NDQtMy44MDYtOC41LTguNS04LjVoLTQyYy00LjY5NDQgMC04LjUgMy44MDU2LTguNSA4LjV2Mzd6IiBmaWxsPSIjMUM5NDNFIiB0Yjp0YWc9IndhbHZlIi8+PHBhdGggZD0ibTcwLjUgNDZjMCAxLjkzMyAxLjU2NyAzLjUgMy41IDMuNWw1MiAxZS00YzEuOTMzIDAgMy41LTEuNTY3IDMuNS0zLjV2LTM3YzAtNC42OTQ0LTMuODA2LTguNS04LjUtOC41aC00MmMtNC42OTQ0IDAtOC41IDMuODA1Ni04LjUgOC41djM3eiIgZmlsbD0idXJsKCNwYWludDFfbGluZWFyXzIwODlfMjE3NjgzKSIvPjxwYXRoIGQ9Im03MC41IDQ2YzAgMS45MzMgMS41NjcgMy41IDMuNSAzLjVsNTIgMWUtNGMxLjkzMyAwIDMuNS0xLjU2NyAzLjUtMy41di0zN2MwLTQuNjk0NC0zLjgwNi04LjUtOC41LTguNWgtNDJjLTQuNjk0NCAwLTguNSAzLjgwNTYtOC41IDguNXYzN3oiIHN0cm9rZT0iI2ZmZiIvPjxwYXRoIGQ9Im0xMTAgMTM2di03MmgtMjF2NzJoMjF6IiBmaWxsPSIjMUM5NDNFIiB0Yjp0YWc9IndhbHZlIi8+PHBhdGggZD0ibTExMCAxMzZ2LTcyaC0yMXY3MmgyMXoiIGZpbGw9InVybCgjcGFpbnQyX2xpbmVhcl8yMDg5XzIxNzY4MykiLz48cGF0aCBkPSJtMTEwIDEzNnYtNzJoLTIxdjcyaDIxeiIgZmlsbD0idXJsKCNwYWludDNfbGluZWFyXzIwODlfMjE3NjgzKSIvPjxwYXRoIGQ9Im0xMDkuNSAxMzUuNXYtNzFoLTIwdjcxaDIweiIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0ibTEyNiA2NGMyLjIwOSAwIDQtMS43OTA4IDQtMy45OTk5di02YzAtMi4yMDkyLTEuNzkxLTQuMDAwMS00LTQuMDAwMWgtNTJjLTIuMjA5MSAwLTQgMS43OTA5LTQgNHY2YzAgMi4yMDkxIDEuNzkwOSA0IDQgNGg1MnoiIGZpbGw9IiM2NDc0ODQiLz48cGF0aCBkPSJtMTI2IDY0YzIuMjA5IDAgNC0xLjc5MDggNC0zLjk5OTl2LTZjMC0yLjIwOTItMS43OTEtNC4wMDAxLTQtNC4wMDAxaC01MmMtMi4yMDkxIDAtNCAxLjc5MDktNCA0djZjMCAyLjIwOTEgMS43OTA5IDQgNCA0aDUyeiIgZmlsbD0idXJsKCNwYWludDRfbGluZWFyXzIwODlfMjE3NjgzKSIvPjxwYXRoIGQ9Im0xMjYgNjIuNWMxLjM4MSAwIDIuNS0xLjExOTMgMi41LTIuNXYtNmMwLTEuMzgwNy0xLjExOS0yLjUtMi41LTIuNWgtNTJjLTEuMzgwNyAwLTIuNSAxLjExOTMtMi41IDIuNXY2YzAgMS4zODA3IDEuMTE5MyAyLjUgMi41IDIuNWg1MnoiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0ibTY3LjI2MiAwcy02Ny4yNjIgMC02Ny4yNjIgMzMuNXYxNjQuMThjMCAxLjMyNTYgMS43OTA5IDIuMzIwMiA0IDIuMzIwMmgxOTJjMi4yMDkgMCA0LTAuOTk0NiA0LTIuMzIwMnYtMTY0LjE4YzAtMzMuNS02Ni4wNy0zMy41LTY2LjA3LTMzLjVoLTMzLjkzem02Ny4wNyA0MC42Yy0xLjI4ODcgMC0yLjMzMzIgMC42MjY4LTIuMzMzMiAxLjR2MTUwLjJjMCAwLjc3MzIgMS4wNDQ3IDEuNCAyLjMzMzIgMS40aDE0LjY2N2MxLjI4ODcgMCAyLjMzMzItMC42MjY4IDIuMzMzMi0xLjR2LTE1MC4yYzAtMC43NzMyLTEuMDQ0Ny0xLjQtMi4zMzMyLTEuNHoiIGZpbGw9IiMwMDAiIGZpbGwtb3BhY2l0eT0iMCIgdGI6dGFnPSJjbGlja0FyZWEiLz48ZGVmcz4KICA8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXJfMjA4OV8yMTc2ODMiIHgxPSI1OC43MiIgeDI9IjU4LjUzIiB5MT0iNjQiIHkyPSIxMzYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzcyNzE3MSIgb2Zmc2V0PSIwIi8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiM3MjcxNzEiIHN0b3Atb3BhY2l0eT0iLjM1IiBvZmZzZXQ9Ii4yNjM4OCIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjNzI3MTcxIiBzdG9wLW9wYWNpdHk9Ii4xIiBvZmZzZXQ9Ii40MTc1OSIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiIG9mZnNldD0iLjQ5ODI5Ii8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiM3MjcxNzEiIHN0b3Atb3BhY2l0eT0iLjEiIG9mZnNldD0iLjU4MDk0Ii8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiM3MjcxNzEiIHN0b3Atb3BhY2l0eT0iLjM1IiBvZmZzZXQ9Ii43MTg1NSIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjNzI3MTcxIiBvZmZzZXQ9IjEiLz4KICA8L2xpbmVhckdyYWRpZW50PgogIDxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQxX2xpbmVhcl8yMDg5XzIxNzY4MyIgeDE9IjEzNC4zIiB4Mj0iNjUuNzA1IiB5MT0iOC4wNDA1IiB5Mj0iOS4wMzA2IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMjAyMDIiIHN0b3Atb3BhY2l0eT0iLjM1IiBvZmZzZXQ9IjAiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMTIiIG9mZnNldD0iLjE0MDkzIi8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjEyIiBvZmZzZXQ9Ii4zOTkzNyIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4zIiBvZmZzZXQ9Ii40OTgyOSIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4xMiIgb2Zmc2V0PSIuNTk3MjEiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMTIiIG9mZnNldD0iLjg1OTQ2Ii8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMjAyMDIiIHN0b3Atb3BhY2l0eT0iLjM1IiBvZmZzZXQ9IjEiLz4KICA8L2xpbmVhckdyYWRpZW50PgogIDxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQyX2xpbmVhcl8yMDg5XzIxNzY4MyIgeDE9Ijk5LjQ3NSIgeDI9IjEwMC4wNiIgeTE9IjY0IiB5Mj0iMTM0LjkyIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMjAyMDIiIHN0b3Atb3BhY2l0eT0iLjM1IiBvZmZzZXQ9IjAiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMTUiIG9mZnNldD0iLjE1ODIzIi8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjEyIiBvZmZzZXQ9Ii4yODE5MyIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yIiBvZmZzZXQ9Ii41MDI5MSIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4xMiIgb2Zmc2V0PSIuNzIxMjgiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMTUiIG9mZnNldD0iLjg0MjMiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMzUiIG9mZnNldD0iLjk5MzQxIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50M19saW5lYXJfMjA4OV8yMTc2ODMiIHgxPSIxMTAiIHgyPSI4OSIgeTE9IjEwMCIgeTI9IjEwMCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjMDIwMjAyIiBzdG9wLW9wYWNpdHk9Ii4yIiBvZmZzZXQ9Ii4wMSIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjMDIwMjAyIiBzdG9wLW9wYWNpdHk9Ii4xMiIgb2Zmc2V0PSIuMDUiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMTIiIG9mZnNldD0iLjE1MzQzIi8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjIiIG9mZnNldD0iLjUiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMTIiIG9mZnNldD0iLjg1Ii8+CiAgIDxzdG9wIHN0b3Atb3BhY2l0eT0iLjEyIiBvZmZzZXQ9Ii45NSIvPgogICA8c3RvcCBzdG9wLW9wYWNpdHk9Ii4yIiBvZmZzZXQ9IjEiLz4KICA8L2xpbmVhckdyYWRpZW50PgogIDxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQ0X2xpbmVhcl8yMDg5XzIxNzY4MyIgeDE9IjcyLjI4NyIgeDI9IjEyNy4xMSIgeTE9IjU1Ljc4IiB5Mj0iNTcuMTQyIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMjAyMDIiIHN0b3Atb3BhY2l0eT0iLjIiIG9mZnNldD0iMCIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjMDIwMjAyIiBzdG9wLW9wYWNpdHk9Ii4xOCIgb2Zmc2V0PSIuMDkwOTU5Ii8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMjAyMDIiIHN0b3Atb3BhY2l0eT0iLjEiIG9mZnNldD0iLjEiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMDgiIG9mZnNldD0iLjIwNTEzIi8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMjAyMDIiIHN0b3Atb3BhY2l0eT0iLjA1IiBvZmZzZXQ9Ii4yMTU1NSIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjMDIwMjAyIiBzdG9wLW9wYWNpdHk9Ii4wMiIgb2Zmc2V0PSIuMzY5NjIiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMDEiIG9mZnNldD0iLjM3NzY4Ii8+CiAgIDxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjAxIiBvZmZzZXQ9Ii42MjQxMyIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjMDIwMjAyIiBzdG9wLW9wYWNpdHk9Ii4wMiIgb2Zmc2V0PSIuNjMxMyIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjMDIwMjAyIiBzdG9wLW9wYWNpdHk9Ii4wNSIgb2Zmc2V0PSIuNzc2MDEiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMDgiIG9mZnNldD0iLjc4OTgiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMSIgb2Zmc2V0PSIuOSIvPgogICA8c3RvcCBzdG9wLWNvbG9yPSIjMDIwMjAyIiBzdG9wLW9wYWNpdHk9Ii4xOCIgb2Zmc2V0PSIuOTA4NDYiLz4KICAgPHN0b3Agc3RvcC1jb2xvcj0iIzAyMDIwMiIgc3RvcC1vcGFjaXR5PSIuMiIgb2Zmc2V0PSIxIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KIDwvZGVmcz4KPC9zdmc+",
+      "public": true
+    }
+  ]
+}
